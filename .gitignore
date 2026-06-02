@@ -1,0 +1,12 @@
+# Mac system files
+.DS_Store
+.DS_Store?
+.Spotlight-V100
+.Trashes
+._*
+
+
+# Large PCAP files (too big for GitHub)
+*.pcap
+*.pcapng
+*.cap
